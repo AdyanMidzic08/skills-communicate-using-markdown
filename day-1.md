@@ -1,5 +1,7 @@
 # Daily Learning
 
+<img alt="cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="200" align="right">
+
 ## Morning Planning
 
 - [ ] Check out the [github blog](https://github.blog/) for topic ideas.
